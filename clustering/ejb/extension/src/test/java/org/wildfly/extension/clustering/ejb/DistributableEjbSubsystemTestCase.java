@@ -57,6 +57,7 @@ public class DistributableEjbSubsystemTestCase extends AbstractSubsystemSchemaTe
      */
     @Test
     public void testInfinispanBeanManagement() throws Exception {
+        assertTrue("Force fail by Tom", false);
         final String subsystemXml = getSubsystemXml();
         final KernelServices ks = createKernelServicesBuilder(createAdditionalInitialization()).setSubsystemXml(subsystemXml).build();
         assertTrue("Subsystem boot failed!", ks.isSuccessfulBoot());
