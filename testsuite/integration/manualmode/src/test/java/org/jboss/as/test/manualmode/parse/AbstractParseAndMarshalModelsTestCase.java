@@ -29,7 +29,7 @@ import org.junit.Assert;
  */
 abstract class AbstractParseAndMarshalModelsTestCase {
 
-    private static final File JBOSS_HOME = Paths.get("target", "jbossas-parse-marshal").toFile();
+    private static final File JBOSS_HOME = Paths.get("jbossas-parse-marshal").toFile();
 
     static final boolean altDistTest = System.getProperty("build.output.dir", "").startsWith("ee-");
 

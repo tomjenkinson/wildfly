@@ -61,7 +61,7 @@ public class WildFlyElytronClientDefaultSSLContextProviderTestCase {
 
     private static final File KEYSTORES_DIR = new File("target/keystores");
 
-    private static final String CONFIG_FILE = "./src/test/resources/wildfly-config-default-ssl-context.xml";
+    private static final String CONFIG_FILE = "../src/test/resources/wildfly-config-default-ssl-context.xml";
 
     @ArquillianResource
     private static ContainerController serverController;

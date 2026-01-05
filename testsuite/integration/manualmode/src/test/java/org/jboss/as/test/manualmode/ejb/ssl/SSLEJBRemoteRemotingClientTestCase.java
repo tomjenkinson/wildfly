@@ -93,7 +93,7 @@ public class SSLEJBRemoteRemotingClientTestCase {
     private static final String REMOTE_TLS = "remote+tls";
 
     private static final File CERTS_DIR = new File(new File("").getAbsoluteFile().getAbsolutePath()
-            + File.separatorChar + "target" + File.separatorChar + "test-classes" + File.separatorChar
+            + File.separatorChar + File.separatorChar + "test-classes" + File.separatorChar
             + "ejb3" + File.separatorChar + "ssl");
 
     private static final String SERVER_KEY_STORE_PATH = new File(CERTS_DIR.getAbsoluteFile(), "jbossClient.keystore")

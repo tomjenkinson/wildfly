@@ -77,9 +77,9 @@ public class TransactionPropagationFailureTestCase {
             .addAsManifestResource(createPermissionsXmlAsset(
                 new RuntimePermission("exitVM", "none"),
                 createFilePermission("read,write", "basedir",
-                    Arrays.asList("target", CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME)),
+                    Arrays.asList(CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME)),
                 createFilePermission("read,write", "basedir",
-                    Arrays.asList("target", CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME, "-")),
+                    Arrays.asList(CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME, "-")),
                 new FilePermission(System.getProperty("jboss.home") + File.separatorChar + "standalone" + File.separatorChar + "tmp" + File.separatorChar + "auth" + File.separatorChar + "-", "read")
                 ), "permissions.xml")
             .addAsManifestResource(new StringAsset("Dependencies: org.jboss.jts\n"), "MANIFEST.MF");
@@ -95,8 +95,8 @@ public class TransactionPropagationFailureTestCase {
             .addAsManifestResource(createPermissionsXmlAsset(
                 new PropertyPermission("jboss.server.data.dir", "read"),
                 // PersistentTestXAResource requires the following permissions
-                createFilePermission("read", "basedir", Arrays.asList("target", "wildfly", "standalone", "data")),
-                createFilePermission("read,write", "basedir", Arrays.asList("target", "wildfly", "standalone", "data", "PersistentTestXAResource"))
+                createFilePermission("read", "basedir", Arrays.asList("wildfly", "standalone", "data")),
+                createFilePermission("read,write", "basedir", Arrays.asList("wildfly", "standalone", "data", "PersistentTestXAResource"))
             ), "permissions.xml")
             .addAsManifestResource(new StringAsset("Dependencies: org.jboss.jts\n"), "MANIFEST.MF");
         return jar;
@@ -295,7 +295,7 @@ public class TransactionPropagationFailureTestCase {
     }
 
     private void assertEmptyClientWftcDataDirectory() {
-        Path wftcDataDirectory = Paths.get("target", CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME);
+        Path wftcDataDirectory = Paths.get(CLIENT_SERVER_JBOSS_HOME, "standalone", "data", WFTC_DATA_DIRECTORY_NAME);
         Assert.assertTrue("Expecting existence of WFTC data directory at " + wftcDataDirectory,
                 wftcDataDirectory.toFile().isDirectory());
         String[] wftcFiles = wftcDataDirectory.toFile().list();

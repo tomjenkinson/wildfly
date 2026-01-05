@@ -148,7 +148,7 @@ public class ElytronRemoteOutboundConnectionTestCase {
     private static final String IP_PERMISSION_MAPPER = "ipPermissionMapper";
 
     private static final String KEY_STORE_KEYPASS = SecurityTestConstants.KEYSTORE_PASSWORD;
-    private static final File WORKDIR = new File(new File("").getAbsoluteFile().getAbsolutePath() + File.separatorChar + "target"
+    private static final File WORKDIR = new File(new File("").getAbsoluteFile().getAbsolutePath() + File.separatorChar
             + File.separatorChar + RESOURCE_PREFIX);
     private static final String SERVER_KEY_STORE_PATH = new File(WORKDIR.getAbsoluteFile(), SecurityTestConstants.SERVER_KEYSTORE)
             .getAbsolutePath();

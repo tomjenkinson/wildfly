@@ -149,7 +149,7 @@ public class GlobalDirectoryBasicTestCase {
 
     private void prepareProperties() throws IOException {
         Files.createDirectories(globalDirectoryPath.resolve("sub"));
-        Path testResourcesPath = Paths.get("src","test", "resources");
+        Path testResourcesPath = Paths.get("..", "src","test", "resources");
 
         Path source = testResourcesPath.resolve(GlobalDirectoryBasicTestCase.class.getPackage().getName().replace(".", File.separator))
                 .resolve("sub")
